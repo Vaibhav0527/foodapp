@@ -68,7 +68,7 @@ handleSearchItems()
       
       {/* Left: Logo */}
       <h1 className="text-3xl font-bold text-[#ff4d2d] tracking-wide">
-        FoodFleet 
+        FoodieGo
       </h1>
 
       {/* Center: Location + Search (hidden on small) */}
